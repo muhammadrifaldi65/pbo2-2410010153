@@ -15,3 +15,11 @@ buildNumber.properties
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+# Hasil build Maven
+target/
+# Berisi kata sandi database, jangan diunggah
+config.properties
+# Pengaturan pribadi NetBeans
+nbproject/private/
+nbactions.xml

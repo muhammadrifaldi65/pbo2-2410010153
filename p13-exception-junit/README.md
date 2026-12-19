@@ -1,4 +1,8 @@
 # HASIL EKSPERIMEN PRAKTIKUM 6
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/37cf1b85-161f-494c-a028-4e7b0ee736c5" />
+
+
 1. Ubah DENDA_PER_HARI menjadi 2000.
 * Results:
 

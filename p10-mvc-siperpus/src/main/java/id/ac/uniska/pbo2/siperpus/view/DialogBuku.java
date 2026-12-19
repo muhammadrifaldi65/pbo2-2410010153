@@ -108,11 +108,6 @@ public class DialogBuku extends javax.swing.JDialog {
 
         kodeField.setColumns(22);
         kodeField.setToolTipText("Isi Kode disini");
-        kodeField.addKeyListener(new java.awt.event.KeyAdapter() {
-            public void keyTyped(java.awt.event.KeyEvent evt) {
-                kodeFieldKeyTyped(evt);
-            }
-        });
         isianPanel.add(kodeField);
 
         judulField.setColumns(22);
@@ -161,14 +156,6 @@ public class DialogBuku extends javax.swing.JDialog {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
-    private void kodeFieldKeyTyped(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_kodeFieldKeyTyped
-        boolean penuh = kodeField.getText().length() >= 10
-                && kodeField.getSelectedText() == null;
-        if (!Character.isDigit(evt.getKeyChar()) || penuh) {
-            evt.consume(); // karakter tidak dimasukkan ke isian
-        }
-    }//GEN-LAST:event_kodeFieldKeyTyped
 
     private void tahunTerbitFieldKeyTyped(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_tahunTerbitFieldKeyTyped
         boolean penuh = tahunTerbitField.getText().length() >= 10

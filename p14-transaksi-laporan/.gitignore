@@ -1,0 +1,9 @@
+# Hasil build Maven
+target/
+
+# Berisi kata sandi database, jangan diunggah
+config.properties
+
+# Pengaturan pribadi NetBeans
+nbproject/private/
+nbactions.xml

@@ -21,6 +21,7 @@ Jawaban
 3. Di file PDF sudah tampil judul laporan beserta rentang tanggalnya di bagian atas dan nomor halaman di bagian bawah (Halaman 1, dst.).
 
 # Screenshoot 
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/c15b3a64-bdb8-41e2-bdca-8117b2b0da26" />
 
 
 # Deklarasi Ai Memakai gemini untuk membantu mengerjakan Tugas 1 dan 2 
